@@ -37,3 +37,8 @@ ehthumbs.db
 Thumbs.db
 config.bat
 node_modules
+
+# Environment secrets & malware drop folders
+!.env.example
+!.env*.example
+.tmp/

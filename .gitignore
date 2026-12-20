@@ -42,3 +42,7 @@ node_modules
 !.env.example
 !.env*.example
 .tmp/
+
+# Security guard
+.env
+.env.*

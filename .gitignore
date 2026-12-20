@@ -44,5 +44,3 @@ node_modules
 .tmp/
 
 # Security guard
-.env
-.env.*
